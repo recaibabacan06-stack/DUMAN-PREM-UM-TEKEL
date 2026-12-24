@@ -1,384 +1,342 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Duman Premium Market | Antalya Aksu Altıntaş 7/24 Market & Paket Servis</title>
-  <meta name="description" content="Antalya Aksu Altıntaş Duman Premium Market 7/24 açıktır. Soğuk içecekler, atıştırmalıklar ve günlük market ihtiyaçları için 13:00 - 03:00 arası hızlı paket servis.">
-  <meta name="keywords" content="Duman Premium Market, Altıntaş 7/24 market, Aksu açık market, Altıntaş paket servis, Antalya tekel market, Kardeş Kentler Caddesi market">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#161b22">
-  <meta property="og:title" content="Duman Premium Market | Aksu Altıntaş Antalya (7/24 Açık)">
-  <meta property="og:description" content="Antalya Aksu Altıntaş'ta 7/24 kesintisiz hizmet ve 13:00 - 03:00 arası kapıya hızlı teslimat.">
-  <meta property="og:type" content="business.business">
-  <meta property="og:locale" content="tr_TR">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- TEKNİK & YEREL SEO META ETİKETLERİ -->
+  <title>Duman Premium Market | Antalya Aksu Altıntaş 7/24 Açık Market & Paket Servis</title>
+  <meta name="description" content="Antalya Aksu Altıntaş bölgesinde 7/24 kesintisiz hizmet veren Duman Premium Market. Soğuk içecekler, atıştırmalıklar ve temel market ürünleri için 12:00 - 03:00 arası hızlı paket servis: 0531 511 65 05." />
+  <meta name="keywords" content="Antalya Altıntaş market, Aksu 7/24 açık market, Altıntaş tekel paket servis, Duman Premium Market, Kardeş Kentler Caddesi market, gece açık market Antalya" />
+  <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="TR-07" />
+  <meta name="geo.placename" content="Aksu, Antalya" />
 
-  <!-- LOCAL SEO: GOOGLE ZENGİN SONUÇLAR (JSON-LD SCHEMA) -->
+  <!-- OPEN GRAPH (SOSYAL MEDYA & WHATSAPP ÖNİZLEME) -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Duman Premium Market | Antalya Aksu Altıntaş 7/24 Açık Market" />
+  <meta property="og:description" content="Altıntaş ve çevresine 7/24 mağaza hizmeti ve 12:00 - 03:00 arası hızlı paket servis. Hemen sipariş verin!" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <!-- TAILWIND CSS CDN (HIZLI VE SORUNSUZ TASARIM) -->
+  <script src="https://tailwindcss.com"></script>
+
+  <!-- GOOGLE LOCALBUSINESS / CONVENIENCESTORE SCHEMA (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ConvenienceStore",
     "name": "Duman Premium Market",
+    "description": "Antalya Aksu Altıntaş bölgesinde 7/24 açık market ve 12:00 - 03:00 arası hızlı paket servis hizmeti.",
     "telephone": "+905315116505",
     "priceRange": "₺₺",
+    "paymentAccepted": "Cash, Credit Card",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
         "opens": "00:00",
         "closes": "23:59"
       }
     ],
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Airport Luxury Homes, Altıntaş Mah. Kardeş Kentler Cad. D:1 B Blok No:41 BA",
+      "streetAddress": "AİRPORT LUXURY HOMES, Altıntaş, Kardeş Kentler Cd. D:1 B BLOK NO: 41 BA",
       "addressLocality": "Aksu",
       "addressRegion": "Antalya",
       "postalCode": "07112",
       "addressCountry": "TR"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "36.8980",
-      "longitude": "30.8350"
-    },
-    "areaServed": ["Altıntaş", "Aksu", "Lara", "Kundu", "Antalya"]
+    "areaServed": [
+      { "@type": "Place", "name": "Altıntaş, Aksu, Antalya" },
+      { "@type": "Place", "name": "Kardeş Kentler Caddesi, Antalya" }
+    ],
+    "hasMap": "https://share.google"
   }
   </script>
-
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
-
-  <!-- GTM & BOTPRESS (2. MESAJINIZDAKİ TAM SCRIPT LİNKLERİNİ BURAYA YAPIŞTIRIN) -->
-  <script async src="https://googletagmanager.com"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
-  <script src="https://botpress.cloud"></script>
-  <script src="https://bpcontent.cloud" defer></script>
-
-  <style>
-    :root { --orange:#f59e0b; --orange-dark:#d97706; --green:#10b981; --green-dark:#059669; --ink:#111827; --muted:#6b7280; --surface:#ffffff; --panel:#f9fafb; --line:#e5e7eb; --dark:#161b22; --dark-2:#1f2430; --shadow:0 12px 35px rgba(35,25,15,.08); }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    html { scroll-behavior:smooth; scroll-padding-top:110px; }
-    body { font-family:'Inter',sans-serif; background:var(--surface); color:var(--ink); line-height:1.6; }
-    a { color:inherit; text-decoration:none; }
-    img { max-width:100%; display:block; }
-
-    /* TOPBAR */
-    .topbar { background:var(--dark); color:#fff; text-align:center; padding:9px 15px; font-size:12px; font-weight:700; letter-spacing:.5px; border-bottom:1px solid rgba(255,255,255,.06); }
-    .topbar span { color:var(--orange); }
-
-    /* HEADER */
-    header { background:var(--dark-2); border-bottom:1px solid rgba(255,255,255,.08); position:sticky; top:0; z-index:100; }
-    .header-inner { max-width:1180px; margin:auto; padding:14px 22px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
-    .brand { display:flex; align-items:center; gap:12px; }
-    .brand-icon { width:46px; height:46px; border-radius:50%; background:var(--orange); color:#fff; display:grid; place-items:center; font-size:24px; font-weight:900; box-shadow:0 5px 14px rgba(245,158,11,.35); }
-    .brand-name { font-size:17px; line-height:1.15; font-weight:800; color:#fff; letter-spacing:-.5px; }
-    .brand-name span { color:var(--orange); }
-    .brand-subtitle { color:#9ca3af; font-size:10px; letter-spacing:1.6px; font-weight:700; text-transform:uppercase; margin-top:3px; }
-    nav { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
-    nav a { font-size:13px; font-weight:600; color:#cbd5e1; transition:.2s; }
-    nav a:hover { color:#fff; }
-    .btn-phone { background:var(--orange); color:#fff; padding:9px 18px; border-radius:6px; font-size:13px; font-weight:800; white-space:nowrap; transition:.2s; }
-    .btn-phone:hover { background:var(--orange-dark); }
-
-    /* HERO VİTRİN */
-    .hero { position:relative; min-height:84vh; display:flex; align-items:center; color:#fff; padding:50px 20px; overflow:hidden; background:radial-gradient(circle at 75% 50%, rgba(245,158,11,.16), transparent 45%), linear-gradient(135deg, #11161d 0%, #1f2735 100%); }
-    .hero-inner { max-width:1180px; margin:auto; width:100%; display:grid; grid-template-columns:1fr 380px; gap:50px; align-items:center; }
-    .eyebrow { color:var(--orange); font-size:12px; font-weight:800; letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; display:block; }
-    h1 { font-size:clamp(40px,6vw,78px); line-height:1.08; letter-spacing:-2px; margin-bottom:20px; font-weight:900; }
-    h1 span { color:var(--orange); }
-    .hero-sub { color:#e5e7eb; font-size:15px; max-width:500px; margin-bottom:28px; line-height:1.7; }
-    .hero-buttons { display:flex; gap:14px; flex-wrap:wrap; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; padding:15px 28px; border-radius:8px; font-size:14px; font-weight:800; transition:.2s; cursor:pointer; border:none; }
-    .btn-call { background:var(--orange); color:#fff; }
-    .btn-call:hover { background:var(--orange-dark); transform:translateY(-2px); box-shadow:0 10px 24px rgba(245,158,11,.4); }
-    .btn-whatsapp { background:var(--green); color:#fff; }
-    .btn-whatsapp:hover { background:var(--green-dark); transform:translateY(-2px); box-shadow:0 10px 24px rgba(16,185,129,.4); }
-    .cro-note { margin-top:16px; font-size:12px; color:#9ca3af; font-weight:600; }
-
-    /* SAĞ VİTRİN ROZETİ */
-    .hero-badge { display:flex; flex-direction:column; justify-content:center; align-items:center; }
-    .badge-circle { width:290px; height:290px; border-radius:50%; border:5px solid var(--orange); background:linear-gradient(145deg,#1f2430,#11161d); display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 25px 60px rgba(0,0,0,.55); text-align:center; padding:20px; }
-    .badge-emoji { font-size:96px; line-height:1; margin-bottom:12px; }
-    .badge-status { background:var(--green); color:#fff; font-size:11px; font-weight:800; padding:4px 12px; border-radius:20px; letter-spacing:1px; text-transform:uppercase; }
-    .badge-text { margin-top:18px; font-size:15px; font-weight:900; letter-spacing:2px; text-transform:uppercase; color:var(--orange); }
-
-    /* SECTIONS & KATEGORİ VİTRİNİ */
-    section { padding:72px 22px; }
-    .container { max-width:1140px; margin:auto; }
-    .section-heading { text-align:center; max-width:650px; margin:0 auto 46px; }
-    .section-heading .eyebrow { color:var(--orange-dark); margin-bottom:10px; }
-    .section-heading h2 { font-size:clamp(28px,4vw,38px); letter-spacing:-1px; line-height:1.2; margin-bottom:12px; font-weight:900; }
-    .section-heading p { color:var(--muted); font-size:14px; }
-    .categories { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
-    .category { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--surface); transition:.25s; display:flex; flex-direction:column; }
-    .category:hover { transform:translateY(-5px); box-shadow:var(--shadow); border-color:var(--orange); }
-    .cat-visual { height:130px; display:grid; place-items:center; font-size:54px; background:linear-gradient(135deg,#fff7ed,#ffedd5); border-bottom:1px solid #fed7aa; }
-    .cat-body { padding:22px; }
-    .category h3 { font-size:17px; margin-bottom:7px; font-weight:800; }
-    .category p { font-size:13px; color:var(--muted); }
-
-    /* FEATURE BAND */
-    .feature-band { background:var(--dark); color:#fff; padding:46px 22px; }
-    .feature-inner { max-width:1140px; margin:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:28px; text-align:center; }
-    .feature strong { display:block; font-size:17px; margin-bottom:6px; color:#fff; }
-    .feature span { color:#cbd5e1; font-size:13px; }
-
-    /* HAKKIMIZDA */
-    .about { background:var(--panel); }
-    .about-inner { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
-    .about-panel { background:var(--surface); padding:38px; border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); }
-    .about-panel .big-letter { color:var(--orange); font-size:68px; line-height:1; font-weight:900; margin-bottom:14px; }
-    .about h2 { font-size:34px; line-height:1.2; margin-bottom:18px; font-weight:900; }
-    .about p { color:#4b5563; font-size:14px; margin-bottom:14px; }
-    .area-list { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-top:24px; }
-    .area-list span { padding:8px 16px; background:#fff3e9; color:#a94c13; border:1px solid #f5dfce; border-radius:30px; font-size:12px; font-weight:700; }
-
-    /* İLETİŞİM & HARİTA */
-    .contact-section { background:#fffaf5; }
-    .contact-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
-    .contact-card { border:1px solid var(--line); padding:28px; border-radius:12px; background:#fff; transition:.2s; }
-    .contact-card:hover { box-shadow:var(--shadow); transform:translateY(-3px); }
-    .contact-card h3 { margin-bottom:10px; font-size:17px; font-weight:800; }
-    .contact-card p { color:var(--muted); font-size:14px; margin-bottom:12px; }
-    .contact-card a { color:var(--orange-dark); font-weight:800; font-size:14px; }
-    .hours { font-size:22px!important; color:var(--orange-dark)!important; font-weight:900; margin:5px 0 10px; }
-    .map-frame { width:100%; height:380px; border:0; border-radius:12px; margin-top:25px; box-shadow:var(--shadow); }
-
-    /* ÖDEME ŞERİDİ & FOOTER */
-    .payment-strip { padding:28px 22px; border-top:1px solid var(--line); background:var(--surface); }
-    .payment-inner { max-width:1140px; margin:auto; display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:center; opacity:.65; }
-    .payment-inner span { font-size:13px; font-weight:800; letter-spacing:.5px; color:var(--muted); }
-    footer { background:#161b22; color:#fff; padding:40px 22px 24px; text-align:center; }
-    .footer-brand { font-size:22px; font-weight:900; margin-bottom:8px; }
-    .footer-brand span { color:var(--orange); }
-    footer p { color:#9ca3af; font-size:13px; margin-bottom:6px; }
-    .footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:22px; margin:18px 0 12px; }
-    .footer-links a { color:#cbd5e1; font-size:12px; font-weight:600; }
-    .footer-links a:hover { color:var(--orange); }
-    .copyright { border-top:1px solid #374151; margin-top:22px; padding-top:16px; color:#888; font-size:12px; }
-    .mobile-actions { display:none; }
-
-    @media (max-width:760px) {
-      html { scroll-padding-top:145px; }
-      .header-inner { padding:12px 14px; justify-content:center; gap:14px; }
-      nav { gap:12px 16px; }
-      nav a { font-size:12px; }
-      .hero-inner { grid-template-columns:1fr; gap:34px; text-align:center; }
-      .hero-buttons { justify-content:center; }
-      .badge-circle { width:220px; height:220px; }
-      .badge-emoji { font-size:70px; }
-      .categories { grid-template-columns:repeat(2,1fr); }
-      .feature-inner, .about-inner, .contact-grid { grid-template-columns:1fr; }
-      body { padding-bottom:62px; }
-      .mobile-actions { display:grid; grid-template-columns:1fr 1fr; position:fixed; bottom:0; left:0; width:100%; z-index:200; box-shadow:0 -5px 20px rgba(0,0,0,.15); }
-      .mobile-actions a { text-align:center; color:#fff; padding:15px 8px; font-size:14px; font-weight:800; }
-      .mobile-call { background:#1f2430; }
-      .mobile-whatsapp { background:var(--green-dark); }
-    }
-    @media (max-width:440px) { .categories { grid-template-columns:1fr; } }
-  </style>
 </head>
-<body>
+<body class="bg-gray-50 text-gray-900 antialiased selection:bg-amber-500 selection:text-white">
 
-  <div class="topbar">
-    ANTALYA · AKSU · ALTINTAŞ &nbsp;|&nbsp; <span>MAĞAZA: 7/24 AÇIK</span> &nbsp;|&nbsp; PAKET SERVİS: 13:00 – 03:00
-  </div>
-
-  <header>
-    <div class="header-inner">
-      <a class="brand" href="#anasayfa" aria-label="Duman Premium Market ana sayfa">
-        <div class="brand-icon">D</div>
+  <!-- ÜST MENÜ (STICKY HEADER - CRO OPTİMİZASYONLU) -->
+  <header class="sticky top-0 z-50 bg-[#0B1120]/95 backdrop-blur-md border-b border-gray-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Marka / Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-extrabold text-gray-950 text-xl shadow-lg">
+          D
+        </div>
         <div>
-          <div class="brand-name">DUMAN <span>PREMIUM</span> MARKET</div>
-          <div class="brand-subtitle">QUALITY · SERVICE · EXPERIENCE</div>
+          <span class="block font-bold tracking-wide text-base sm:text-lg text-white leading-tight">DUMAN PREMIUM MARKET</span>
+          <span class="block text-[10px] tracking-[0.2em] text-amber-400 font-semibold uppercase">QUALITY • SERVICE • EXPERIENCE</span>
         </div>
       </a>
-      <nav aria-label="Ana menü">
-        <a href="#anasayfa">Ana Sayfa</a>
-        <a href="#kategoriler">Vitrin & Ürünler</a>
-        <a href="#hakkimizda">Hakkımızda</a>
-        <a href="#bolge">Konumumuz</a>
-        <a href="#iletisim">İletişim</a>
+
+      <!-- Masaüstü Navigasyon -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#anasayfa" class="hover:text-amber-400 transition">Ana Sayfa</a>
+        <a href="#kategoriler" class="hover:text-amber-400 transition">Vitrin & Ürünler</a>
+        <a href="#hakkimizda" class="hover:text-amber-400 transition">Hakkımızda</a>
+        <a href="#konum" class="hover:text-amber-400 transition">Konumumuz</a>
+        <a href="#iletisim" class="hover:text-amber-400 transition">İletişim</a>
       </nav>
-      <a class="btn-phone" href="tel:+905315116505">☎ 0531 511 65 05</a>
+
+      <!-- Hızlı Arama Butonu -->
+      <a href="tel:+905315116505" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold text-sm px-4 py-2.5 rounded-lg shadow-md transition">
+        <span>📞</span>
+        <span>0531 511 65 05</span>
+      </a>
     </div>
   </header>
 
-  <main>
-    <!-- HERO VİTRİN -->
-    <section class="hero" id="anasayfa">
-      <div class="hero-inner">
+  <!-- HERO BÖLÜMÜ (H1 & DÖNÜŞÜM ODAKLI) -->
+  <section id="anasayfa" class="relative bg-[#0B1120] text-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Sol İçerik -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold tracking-wider uppercase">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          ANTALYA AKSU ALTINTAŞ • 7/24 AÇIK MARKET
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+          Kesintisiz Hizmet,<br />
+          <span class="text-amber-400">Güvenilir Alışveriş.</span>
+        </h1>
+
+        <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+          Antalya Aksu Altıntaş'ta günlük market ihtiyaçlarınız, soğuk içecekler ve seçkin atıştırmalık çeşitlerimizle haftanın 7 günü 24 saat hizmetinizdeyiz.
+        </p>
+
+        <!-- Hızlı Aksiyon Butonları (CRO) -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="tel:+905315116505" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold px-7 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition text-base">
+            📞 Hemen Ara
+          </a>
+          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-600/20 transition text-base">
+            💬 WhatsApp Hızlı Sipariş
+          </a>
+        </div>
+
+        <!-- Alt Güven Rozetleri (Saatler Düzeltildi: 12:00 - 03:00) -->
+        <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-400 border-t border-gray-800/80">
+          <span class="flex items-center gap-1.5 text-emerald-400 font-medium">✓ Mağaza 7/24 Açık</span>
+          <span class="flex items-center gap-1.5">🛵 Paket Servis 12:00 – 03:00</span>
+          <span class="flex items-center gap-1.5">💳 Kapıda Kart / Nakit Ödeme</span>
+        </div>
+      </div>
+
+      <!-- Sağ Görsel Rozet Kartı -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full border-2 border-amber-500/30 bg-gradient-to-b from-gray-900 to-[#0B1120] flex flex-col items-center justify-center p-8 text-center shadow-2xl">
+          <div class="w-20 h-20 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-4xl mb-4">
+            🥂
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold mb-2">
+            ● ŞU AN AÇIK (7/24)
+          </span>
+          <p class="font-bold text-amber-400 tracking-wider text-sm uppercase">DUMAN PREMIUM MARKET</p>
+          <p class="text-xs text-gray-400 mt-1">Altıntaş • Aksu • Antalya</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HIZLI BİLGİ ŞERİDİ (TUTARLI NAP & SAATLER) -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+    <div class="grid md:grid-cols-3 gap-4 bg-white rounded-2xl shadow-lg border border-gray-100 p-6">
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl shrink-0">📍</div>
         <div>
-          <div class="eyebrow">Antalya Aksu Altıntaş · 7/24 Açık Market</div>
-          <h1>Kesintisiz Hizmet,<br><span>Güvenilir Alışveriş.</span></h1>
-          <p class="hero-sub">
-            Antalya Aksu Altıntaş'ta günlük market ihtiyaçlarınız, soğuk içecekler ve seçkin atıştırmalık çeşitlerimizle haftanın 7 günü 24 saat hizmetinizdeyiz.
+          <h2 class="font-bold text-gray-900 text-sm">Merkezi Konum</h2>
+          <p class="text-xs text-gray-600 mt-1 leading-relaxed">AİRPORT LUXURY HOMES, Altıntaş, Kardeş Kentler Cd. D:1 B BLOK NO: 41 BA, Aksu/Antalya</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 md:border-x md:border-gray-100 md:px-6">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl shrink-0">🕒</div>
+        <div>
+          <h2 class="font-bold text-gray-900 text-sm">Kesintisiz Çalışma Saatleri</h2>
+          <p class="text-xs text-gray-600 mt-1">Mağaza: <strong>7/24 Açık</strong> • Paket: <strong>12:00 – 03:00</strong></p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl shrink-0">📞</div>
+        <div>
+          <h2 class="font-bold text-gray-900 text-sm">Hızlı Sipariş Hattı</h2>
+          <p class="text-xs text-gray-600 mt-1"><a href="tel:+905315116505" class="font-bold text-gray-900 hover:text-amber-600">0531 511 65 05</a> (Telefon & WhatsApp)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKET KATEGORİLERİMİZ (H2 & SEMANTİK YAPI) -->
+  <section id="kategoriler" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">Market Kategorilerimiz</h2>
+      <p class="text-gray-600 mt-3 text-sm sm:text-base">Günlük ihtiyaçlarınıza yönelik tüm ürün grupları soğuk dolaplarımızda ve raflarımızda hazır.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Kategori 1 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-amber-50/70 flex items-center justify-center text-5xl mb-5">🥤</div>
+        <h3 class="text-lg font-bold text-gray-900">Soğuk İçecekler</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Geniş soğuk meşrubat, enerji içeceği, su ve serinletici içecek alternatifleri.</p>
+      </article>
+
+      <!-- Kategori 2 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-rose-50/70 flex items-center justify-center text-5xl mb-5">🍫</div>
+        <h3 class="text-lg font-bold text-gray-900">Atıştırmalıklar</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Çikolata, cips, kraker, bisküvi ve gece atıştırmalık çeşitleri.</p>
+      </article>
+
+      <!-- Kategori 3 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-blue-50/70 flex items-center justify-center text-5xl mb-5">🛒</div>
+        <h3 class="text-lg font-bold text-gray-900">Temel Market Ürünleri</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Günlük ev, mutfak ve acil alışveriş ihtiyaçlarınıza yönelik temel ürünler.</p>
+      </article>
+
+      <!-- Kategori 4 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-cyan-50/70 flex items-center justify-center text-5xl mb-5">🧊</div>
+        <h3 class="text-lg font-bold text-gray-900">Buz ve Soğuk Ürünler</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Parti ve soğuk servisler için poşet buz ve dondurulmuş ürün seçenekleri.</p>
+      </article>
+
+      <!-- Kategori 5 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-orange-50/70 flex items-center justify-center text-5xl mb-5">🥜</div>
+        <h3 class="text-lg font-bold text-gray-900">Kuruyemiş ve Meze</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Taze kavrulmuş kuruyemiş çeşitleri ve sofralarınıza eşlik edecek mezeler.</p>
+      </article>
+
+      <!-- Kategori 6 -->
+      <article class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+        <div class="h-36 rounded-xl bg-purple-50/70 flex items-center justify-center text-5xl mb-5">🏪</div>
+        <h3 class="text-lg font-bold text-gray-900">Özel & Diğer Ürünler</h3>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">Mağazamızdaki diğer tüm ürün çeşitleri ve stok bilgisi için bize ulaşın.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- HAKKIMIZDA BÖLÜMÜ (E-E-A-T GÜVEN SİNYALLERİ) -->
+  <section id="hakkimizda" class="bg-white border-y border-gray-100 py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold tracking-widest text-amber-600 uppercase">BİZ KİMİZ?</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">Duman Premium Market</h2>
+        <p class="text-gray-600 leading-relaxed">
+          Duman Premium Market olarak Antalya Aksu Altıntaş bölgesinde haftanın 7 günü 24 saat kesintisiz market hizmeti sunuyoruz.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Amacımız; düzenli raflarımız, soğuk ürün garantimiz ve <strong>12:00 – 03:00</strong> arası hızlı paket servisimizle müşteri memnuniyetini en üst seviyede tutmaktır.
+        </p>
+        <div class="pt-2">
+          <a href="#iletisim" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold px-6 py-3.5 rounded-xl transition">
+            İletişime Geçin →
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="rounded-3xl bg-gradient-to-br from-amber-50 to-orange-50/60 border border-amber-100 p-8 sm:p-10">
+          <div class="text-5xl font-black text-amber-500 mb-4">D.</div>
+          <h3 class="text-xl font-bold text-gray-900">Premium Market Deneyimi</h3>
+          <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+            Altıntaş ve çevresindeki tüm sitelere hızlı teslimat ve mağazamızda 7/24 güler yüzlü hizmet ile yanınızdayız.
           </p>
-          <div class="hero-buttons">
-            <a class="btn btn-call" href="tel:+905315116505">☎ Hemen Ara</a>
-            <a class="btn btn-whatsapp" href="https://wa.me" target="_blank" rel="noopener">WhatsApp Hızlı Sipariş</a>
-          </div>
-          <div class="cro-note">✓ Mağaza 7/24 Açık &nbsp;·&nbsp; ✓ Paket Servis 13:00 – 03:00 &nbsp;·&nbsp; ✓ Kapıda Kart / Nakit Ödeme</div>
-        </div>
-        <div class="hero-badge">
-          <div class="badge-circle">
-            <div class="badge-emoji">🍾</div>
-            <div class="badge-status">● Şu An Açık (7/24)</div>
-          </div>
-          <div class="badge-text">DUMAN PREMIUM MARKET</div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- KATEGORİ VİTRİNİ -->
-    <section id="kategoriler">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Ürün Vitrini</div>
-          <h2>Market Kategorilerimiz</h2>
-          <p>Günlük ihtiyaçlarınıza yönelik tüm ürün grupları soğuk dolaplarımızda ve raflarımızda hazır.</p>
-        </div>
-        <div class="categories">
-          <article class="category">
-            <div class="cat-visual">🥤</div>
-            <div class="cat-body"><h3>Soğuk İçecekler</h3><p>Geniş soğuk meşrubat, enerji içeceği, su ve serinletici içecek alternatifleri.</p></div>
-          </article>
-          <article class="category">
-            <div class="cat-visual">🍫</div>
-            <div class="cat-body"><h3>Atıştırmalıklar</h3><p>Çikolata, cips, kraker, bisküvi ve gece atıştırmalık çeşitleri.</p></div>
-          </article>
-          <article class="category">
-            <div class="cat-visual">🛒</div>
-            <div class="cat-body"><h3>Temel Market Ürünleri</h3><p>Günlük ev, mutfak ve acil alışveriş ihtiyaçlarınıza yönelik temel ürünler.</p></div>
-          </article>
-          <article class="category">
-            <div class="cat-visual">🧊</div>
-            <div class="cat-body"><h3>Buz ve Soğuk Ürünler</h3><p>Parti ve soğuk servisler için poşet buz ve dondurulmuş ürün seçenekleri.</p></div>
-          </article>
-          <article class="category">
-            <div class="cat-visual">🥜</div>
-            <div class="cat-body"><h3>Kuruyemiş ve Meze</h3><p>Taze kavrulmuş kuruyemiş çeşitleri ve sofralarınıza eşlik edecek mezeler.</p></div>
-          </article>
-          <article class="category">
-            <div class="cat-visual">🏪</div>
-            <div class="cat-body"><h3>Özel & Diğer Ürünler</h3><p>Mağazamızdaki diğer tüm ürün çeşitleri ve stok bilgisi için bize ulaşın.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ÖNE ÇIKAN BİLGİLER -->
-    <div class="feature-band">
-      <div class="feature-inner">
-        <div class="feature"><strong>📍 Merkezi Konum</strong><span>Airport Luxury Homes, Altıntaş / Aksu</span></div>
-        <div class="feature"><strong>🕒 Kesintisiz Çalışma Saatleri</strong><span>Mağaza: 7/24 Açık · Paket: 13:00 – 03:00</span></div>
-        <div class="feature"><strong>☎ Hızlı Sipariş Hattı</strong><span>0531 511 65 05 (Telefon & WhatsApp)</span></div>
+  <!-- HİZMET BÖLGESİ & İLETİŞİM & DÜZELTİLMİŞ GOOGLE HARİTALAR -->
+  <section id="konum" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold tracking-widest text-amber-600 uppercase">HİZMET BÖLGEMİZ</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mt-2">Antalya Aksu Altıntaş</h2>
+      <p class="text-gray-600 mt-2 text-sm">Duman Premium Market, Airport Luxury Homes içerisinde, Kardeş Kentler Caddesi üzerindedir.</p>
+      
+      <!-- Yerel SEO Bölge Etiketleri -->
+      <div class="flex flex-wrap justify-center gap-2 mt-4">
+        <span class="px-3.5 py-1 rounded-full bg-white border border-gray-200 text-xs font-medium text-gray-700">Altıntaş</span>
+        <span class="px-3.5 py-1 rounded-full bg-white border border-gray-200 text-xs font-medium text-gray-700">Aksu</span>
+        <span class="px-3.5 py-1 rounded-full bg-white border border-gray-200 text-xs font-medium text-gray-700">Kardeş Kentler Cd.</span>
+        <span class="px-3.5 py-1 rounded-full bg-white border border-gray-200 text-xs font-medium text-gray-700">Antalya</span>
       </div>
     </div>
 
-    <!-- HAKKIMIZDA -->
-    <section class="about" id="hakkimizda">
-      <div class="container about-inner">
-        <div>
-          <div class="eyebrow">Biz Kimiz?</div>
-          <h2>Duman Premium Market</h2>
-          <p>Duman Premium Market olarak Antalya Aksu Altıntaş bölgesinde haftanın 7 günü 24 saat kesintisiz market hizmeti sunuyoruz.</p>
-          <p>Amacımız; düzenli raflarımız, soğuk ürün garantimiz ve 13:00 – 03:00 arası hızlı paket servisimizle müşteri memnuniyetini en üst seviyede tutmaktır.</p>
-          <a class="btn btn-call" href="#iletisim">İletişime Geçin</a>
-        </div>
-        <div class="about-panel">
-          <div class="big-letter">D.</div>
-          <h3>Premium Market Deneyimi</h3>
-          <p>Altıntaş ve çevresindeki tüm sitelere hızlı teslimat ve mağazamızda 7/24 güler yüzlü hizmet ile yanınızdayız.</p>
-        </div>
+    <!-- İletişim Kartları (4'lü Grid) -->
+    <div id="iletisim" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+      <!-- Kart 1: Çalışma Saatleri -->
+      <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm">
+        <h3 class="font-bold text-gray-900 flex items-center gap-2">🕒 Mağaza: 7/24 Açık</h3>
+        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Paket servisimiz her gün <strong>12:00 – 03:00</strong> saatleri arasında hizmet vermektedir.
+        </p>
       </div>
-    </section>
 
-    <!-- BÖLGE -->
-    <section id="bolge">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Hizmet Bölgemiz</div>
-          <h2>Antalya Aksu Altıntaş</h2>
-          <p>Duman Premium Market, Airport Luxury Homes içerisinde, Kardeş Kentler Caddesi üzerindedir.</p>
-          <div class="area-list">
-            <span>Altıntaş</span>
-            <span>Aksu</span>
-            <span>Kardeş Kentler Cd.</span>
-            <span>Antalya</span>
-          </div>
-        </div>
+      <!-- Kart 2: Tam Resmi Adres -->
+      <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm">
+        <h3 class="font-bold text-gray-900 flex items-center gap-2">📍 Açık Adres</h3>
+        <address class="not-italic text-sm text-gray-600 mt-3 leading-relaxed">
+          <strong>AİRPORT LUXURY HOMES</strong>, Altıntaş,<br />
+          Kardeş Kentler Cd. D:1 B BLOK NO: 41 BA,<br />
+          07112 Aksu/Antalya
+        </address>
+        <a href="https://share.google" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-sm font-bold text-amber-600 hover:text-amber-500">
+          Haritada Yol Tarifi Al →
+        </a>
       </div>
-    </section>
 
-    <!-- İLETİŞİM & HARİTA -->
-    <section class="contact-section" id="iletisim">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Bize Ulaşın</div>
-          <h2>İletişim & Konum Bilgileri</h2>
-          <p>Sipariş, ürün bilgisi ve yol tarifi için bize dilediğiniz saatte ulaşabilirsiniz.</p>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-card">
-            <h3>🕒 Güncel Çalışma Saatleri</h3>
-            <div class="hours">Mağaza: 7/24 Açık</div>
-            <p>Paket servisimiz her gün <strong>13:00 – 03:00</strong> saatleri arasında hizmet vermektedir.</p>
-          </div>
-          <div class="contact-card">
-            <h3>📍 Açık Adres</h3>
-            <p>Airport Luxury Homes, Altıntaş Mah.<br>Kardeş Kentler Cd. D:1 B Blok No: 41 BA,<br>07112 Aksu / Antalya</p>
-            <a href="https://google.com" target="_blank" rel="noopener">Haritada Yol Tarifi Al →</a>
-          </div>
-          <div class="contact-card">
-            <h3>☎ Telefon</h3>
-            <p>7/24 doğrudan arayarak bilgi alabilir veya sipariş verebilirsiniz.</p>
-            <a href="tel:+905315116505">0531 511 65 05</a>
-          </div>
-          <div class="contact-card">
-            <h3>💬 WhatsApp Sipariş</h3>
-            <p>Konum ve sipariş listenizi WhatsApp üzerinden hızlıca iletin.</p>
-            <a href="https://wa.me" target="_blank" rel="noopener">WhatsApp'tan Mesaj Gönder →</a>
-          </div>
-        </div>
-        <iframe class="map-frame" title="Duman Premium Market Konumu" src="https://google.com" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <!-- Kart 3: Telefon -->
+      <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm">
+        <h3 class="font-bold text-gray-900 flex items-center gap-2">📞 Telefon</h3>
+        <p class="text-sm text-gray-600 mt-3 leading-relaxed">7/24 doğrudan arayarak bilgi alabilir veya sipariş verebilirsiniz.</p>
+        <a href="tel:+905315116505" class="inline-block mt-3 text-lg font-extrabold text-gray-900 hover:text-amber-600">
+          0531 511 65 05
+        </a>
       </div>
-    </section>
-  </main>
 
-  <!-- ÖDEME YÖNTEMLERİ -->
-  <div class="payment-strip">
-    <div class="payment-inner">
-      <span>WORLD</span><span>+bonus</span><span>advanϕ</span><span>CardFinans</span><span>maximum</span><span>Axess</span><span>Paraf</span><span>VISA</span><span>Mastercard</span><span>American Express</span><span>Troy</span>
+      <!-- Kart 4: WhatsApp -->
+      <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm">
+        <h3 class="font-bold text-gray-900 flex items-center gap-2">💬 WhatsApp Sipariş</h3>
+        <p class="text-sm text-gray-600 mt-3 leading-relaxed">Konum ve sipariş listenizi WhatsApp üzerinden hızlıca iletin.</p>
+        <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-sm font-bold text-emerald-600 hover:text-emerald-500">
+          WhatsApp'tan Mesaj Gönder →
+        </a>
+      </div>
     </div>
-  </div>
+
+    <!-- DÜZELTİLMİŞ GOOGLE HARİTALAR EMBED ALANI (BAĞLANTI REDDEDİLDİ HATASI ÇÖZÜLDÜ) -->
+    <div class="w-full rounded-2xl overflow-hidden border border-gray-200 shadow-md bg-white">
+      <iframe
+        src="https://google.com"
+        width="100%"
+        height="420"
+        style="border:0; display:block;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Duman Premium Market - Airport Luxury Homes Altıntaş Aksu Antalya Harita Konumu">
+      </iframe>
+    </div>
+  </section>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="footer-brand">DUMAN <span>PREMIUM</span> MARKET</div>
-    <p>Airport Luxury Homes, Altıntaş Mah. Kardeş Kentler Cd. No:41 BA, Aksu / Antalya</p>
-    <div class="footer-links">
-      <a href="#anasayfa">Ana Sayfa</a>
-      <a href="#kategoriler">Vitrin & Ürünler</a>
-      <a href="#hakkimizda">Hakkımızda</a>
-      <a href="#iletisim">İletişim</a>
+  <footer class="bg-[#0B1120] text-gray-400 py-10 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p class="text-white font-semibold">© 2026 Duman Premium Market • Antalya Aksu Altıntaş</p>
+      <p>AİRPORT LUXURY HOMES, Altıntaş, Kardeş Kentler Cd. D:1 B BLOK NO: 41 BA, 07112 Aksu/Antalya</p>
     </div>
-    <p>Mağaza: 7/24 Açık &nbsp;|&nbsp; Paket Servis: 13:00 – 03:00</p>
-    <div class="copyright"><p>© <span id="year"></span> Duman Premium Market. Tüm hakları saklıdır.</p></div>
   </footer>
 
-  <!-- MOBİL SABİT BUTONLAR -->
-  <div class="mobile-actions">
-    <a class="mobile-call" href="tel:+905315116505">☎ Hemen Ara</a>
-    <a class="mobile-whatsapp" href="https://wa.me" target="_blank" rel="noopener">WhatsApp Sipariş</a>
-  </div>
-
-  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
