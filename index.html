@@ -53,7 +53,7 @@
     nav a:hover { color:#fff; }
     .call-top { background:var(--accent); color:#fff; padding:8px 16px; border-radius:6px; font-size:13px; font-weight:700; }
     .banner { position:relative; overflow:hidden; min-height:78vh; display:flex; align-items:center; background:var(--navy); color:#fff; padding:60px 20px; }
-    .banner-bg { position:absolute; inset:0; background:url('./15.jpeg') center/cover no-repeat; transform:scale(1); animation:bannerKenBurns 22s ease-in-out infinite alternate; will-change:transform; z-index:0; }
+    .banner-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; animation:bannerKenBurns 22s ease-in-out infinite alternate; z-index:0; }
     .banner::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(22,27,34,.75),rgba(22,27,34,.85)); z-index:1; }
     .banner-glow { position:absolute; width:520px; height:520px; right:-120px; top:-110px; border-radius:50%; background:radial-gradient(circle,rgba(245,158,11,.16) 0%,rgba(245,158,11,0) 70%); pointer-events:none; animation:ambientDrift 16s ease-in-out infinite alternate; z-index:2; }
     @keyframes bannerKenBurns {
@@ -185,7 +185,7 @@
 
   <main id="top">
     <section class="banner">
-      <div class="banner-bg" aria-hidden="true"></div>
+      <img src="./15.jpeg" alt="" aria-hidden="true" class="banner-bg">
       <div class="banner-glow" aria-hidden="true"></div>
       <div class="banner-inner">
         <div class="tag">Antalya · Aksu · Altıntaş</div>
@@ -381,19 +381,41 @@
     const lightboxPrev = document.getElementById("lightboxPrev");
     const lightboxNext = document.getElementById("lightboxNext");
     const galleryImgs = Array.from(document.querySelectorAll(".gallery-item img"));
+    let visibleImgs = galleryImgs.slice();
     let currentIdx = 0;
 
-    function openLightbox(index) {
-      currentIdx = (index + galleryImgs.length) % galleryImgs.length;
-      const img = galleryImgs[currentIdx];
-      lightboxImg.src = img.src;
+    function refreshVisibleImgs() {
+      visibleImgs = items
+        .filter(item => item.style.display !== "none")
+        .map(item => item.querySelector("img"))
+        .filter(Boolean);
+    }
+
+    function openLightboxByImg(targetImg) {
+      refreshVisibleImgs();
+      if (!visibleImgs.length) return;
+      const foundIdx = visibleImgs.indexOf(targetImg);
+      currentIdx = foundIdx >= 0 ? foundIdx : 0;
+      const img = visibleImgs[currentIdx];
+      lightboxImg.src = img.currentSrc || img.getAttribute("src");
       lightboxImg.alt = img.alt;
       lightbox.classList.add("open");
       lightbox.setAttribute("aria-hidden", "false");
     }
 
-    galleryImgs.forEach((img, idx) => {
-      img.addEventListener("click", () => openLightbox(idx));
+    function openLightbox(index) {
+      refreshVisibleImgs();
+      if (!visibleImgs.length) return;
+      currentIdx = (index + visibleImgs.length) % visibleImgs.length;
+      const img = visibleImgs[currentIdx];
+      lightboxImg.src = img.currentSrc || img.getAttribute("src");
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+    }
+
+    galleryImgs.forEach(img => {
+      img.addEventListener("click", () => openLightboxByImg(img));
     });
 
     function closeLightbox() {
