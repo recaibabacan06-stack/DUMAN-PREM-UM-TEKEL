@@ -32,7 +32,7 @@
     nav { display:flex; gap:22px; font-size:13px; font-weight:600; color:#cbd5e1; }
     nav a:hover { color:#fff; }
     .call-top { background:var(--accent); color:#fff; padding:8px 16px; border-radius:6px; font-size:13px; font-weight:700; }
-    .banner { min-height:78vh; display:flex; align-items:center; background:linear-gradient(180deg,rgba(22,27,34,.75),rgba(22,27,34,.85)),url('https://unsplash.com') center/cover; color:#fff; padding:60px 20px; }
+    .banner { min-height:78vh; display:flex; align-items:center; background:linear-gradient(180deg,rgba(22,27,34,.75),rgba(22,27,34,.85)),url('./15.jpeg') center/cover; color:#fff; padding:60px 20px; }
     .banner-inner { max-width:1100px; margin:auto; width:100%; }
     .tag { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:12px; }
     h1 { font-size:clamp(38px,6vw,72px); line-height:1.1; font-weight:900; margin-bottom:18px; }
@@ -50,8 +50,22 @@
     .title-box p { color:var(--sub); font-size:14px; }
     .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
     .card { border:1px solid var(--border); border-radius:12px; padding:26px; background:#fff; }
+    .card-thumb { width:100%; height:165px; object-fit:cover; border-radius:8px; margin-bottom:12px; display:block; background:var(--alt); }
     .card h3 { font-size:17px; margin:10px 0 6px; }
     .card p { font-size:13px; color:var(--sub); }
+    .gallery-tabs { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:28px; }
+    .tab-btn { border:1px solid var(--border); background:#fff; color:var(--text); padding:9px 16px; border-radius:999px; font-size:13px; font-weight:700; cursor:pointer; }
+    .tab-btn.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+    .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .gallery-item { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#fff; cursor:pointer; }
+    .gallery-item img { width:100%; height:190px; object-fit:cover; display:block; background:var(--alt); }
+    .gallery-cap { padding:10px 12px; font-size:12px; font-weight:700; color:var(--text); display:flex; justify-content:space-between; gap:8px; }
+    .gallery-cap span { color:var(--sub); font-weight:600; }
+    .lightbox { position:fixed; inset:0; background:rgba(22,27,34,.92); display:none; align-items:center; justify-content:center; padding:20px; z-index:999; }
+    .lightbox.open { display:flex; }
+    .lightbox-box { max-width:900px; width:100%; position:relative; }
+    .lightbox-box img { width:100%; max-height:80vh; object-fit:contain; border-radius:12px; display:block; margin:auto; background:#111827; }
+    .lightbox-close { position:absolute; top:-42px; right:0; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:6px 14px; font-weight:700; cursor:pointer; }
     .strip { background:var(--navy); color:#fff; padding:40px 20px; text-align:center; }
     .strip-grid { max-width:1100px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; }
     .strip strong { display:block; font-size:16px; margin-bottom:4px; }
@@ -86,6 +100,7 @@
       </a>
       <nav>
         <a href="#urunler">Ürünler</a>
+        <a href="#galeri">Galeri</a>
         <a href="#hakkimizda">Hakkımızda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -113,12 +128,46 @@
           <p>İhtiyacınız olan tüm ürünler mağazamızda ve kapınızda.</p>
         </div>
         <div class="grid-3">
-          <div class="card"><div>🥤</div><h3>Soğuk İçecekler</h3><p>Geniş içecek ve meşrubat çeşitleri.</p></div>
-          <div class="card"><div>🍫</div><h3>Atıştırmalıklar</h3><p>Çikolata, cips ve bisküvi seçenekleri.</p></div>
-          <div class="card"><div>🛒</div><h3>Temel Market</h3><p>Günlük ev ve mutfak ihtiyaçları.</p></div>
-          <div class="card"><div>🧊</div><h3>Buz & Soğuk Ürün</h3><p>Servis için buz ve soğuk ürünler.</p></div>
-          <div class="card"><div>🥜</div><h3>Kuruyemiş & Meze</h3><p>Taze kuruyemiş ve meze alternatifleri.</p></div>
-          <div class="card"><div>🏪</div><h3>Diğer Ürünler</h3><p>Geniş ürün yelpazemiz için bize ulaşın.</p></div>
+          <div class="card"><img src="./13.jpeg" alt="Soğuk İçecekler" class="card-thumb" loading="lazy"><h3>Soğuk İçecekler</h3><p>Geniş içecek ve meşrubat çeşitleri.</p></div>
+          <div class="card"><img src="./16.jpeg" alt="Atıştırmalıklar" class="card-thumb" loading="lazy"><h3>Atıştırmalıklar</h3><p>Çikolata, cips ve bisküvi seçenekleri.</p></div>
+          <div class="card"><img src="./1.jpeg" alt="Temel Market" class="card-thumb" loading="lazy"><h3>Temel Market</h3><p>Günlük ev ve mutfak ihtiyaçları.</p></div>
+          <div class="card"><img src="./12.jpeg" alt="Buz & Soğuk Ürün" class="card-thumb" loading="lazy"><h3>Buz & Soğuk Ürün</h3><p>Servis için buz ve soğuk ürünler.</p></div>
+          <div class="card"><img src="./6.jpeg" alt="Kuruyemiş & Meze" class="card-thumb" loading="lazy"><h3>Kuruyemiş & Meze</h3><p>Taze kuruyemiş ve meze alternatifleri.</p></div>
+          <div class="card"><img src="./3.jpeg" alt="Diğer Ürünler" class="card-thumb" loading="lazy"><h3>Diğer Ürünler</h3><p>Geniş ürün yelpazemiz için bize ulaşın.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="info-section">
+      <div class="wrap">
+        <div class="title-box">
+          <h2>Galeri & Vitrin</h2>
+          <p>Mağaza içi reyonlarımız, soğutucu dolaplarımız ve vitrin görünümleri.</p>
+        </div>
+        <div class="gallery-tabs" role="tablist" aria-label="Galeri kategorileri">
+          <button type="button" class="tab-btn active" data-filter="all">Tümü (17)</button>
+          <button type="button" class="tab-btn" data-filter="ic-mekan">İç Mekan</button>
+          <button type="button" class="tab-btn" data-filter="sogutucu">Soğutucu & İçecek</button>
+          <button type="button" class="tab-btn" data-filter="vitrin">Raflar & Vitrin</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item" data-cat="vitrin"><img src="./1.jpeg" alt="Vitrin 1" loading="lazy"><div class="gallery-cap">Reyon Görünümü <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./2.jpeg" alt="Vitrin 2" loading="lazy"><div class="gallery-cap">Kasa & Stand <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./3.jpeg" alt="İç Mekan 3" loading="lazy"><div class="gallery-cap">Mağaza Koridoru <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./4.jpeg" alt="İç Mekan 4" loading="lazy"><div class="gallery-cap">Giriş Hattı <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./5.jpeg" alt="Vitrin 5" loading="lazy"><div class="gallery-cap">Aydınlatmalı Raflar <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./6.jpeg" alt="Vitrin 6" loading="lazy"><div class="gallery-cap">Ürün Dizilimi <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./7.jpeg" alt="İç Mekan 7" loading="lazy"><div class="gallery-cap">Geniş Alan <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./8.jpeg" alt="İç Mekan 8" loading="lazy"><div class="gallery-cap">Mağaza İçi <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./9.jpeg" alt="Vitrin 9" loading="lazy"><div class="gallery-cap">Orta Stand <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./10.jpeg" alt="Vitrin 10" loading="lazy"><div class="gallery-cap">Raf Bölümü <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./11.jpeg" alt="Vitrin 11" loading="lazy"><div class="gallery-cap">Dış Tabela & Giriş <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="sogutucu"><img src="./12.jpeg" alt="Soğutucu 12" loading="lazy"><div class="gallery-cap">Soğuk Ürün Hattı <span>Soğutucu</span></div></div>
+          <div class="gallery-item" data-cat="sogutucu"><img src="./13.jpeg" alt="Soğutucu 13" loading="lazy"><div class="gallery-cap">İçecek Dolapları <span>Soğutucu</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./14.jpeg" alt="İç Mekan 14" loading="lazy"><div class="gallery-cap">Köşe Düzeni <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./15.jpeg" alt="İç Mekan 15" loading="lazy"><div class="gallery-cap">Panoramik Görünüm <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./16.jpeg" alt="Vitrin 16" loading="lazy"><div class="gallery-cap">Atıştırmalık Reyonu <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./17.jpeg" alt="Vitrin 17" loading="lazy"><div class="gallery-cap">Cephe & Giriş <span>Vitrin</span></div></div>
         </div>
       </div>
     </section>
@@ -190,6 +239,46 @@
     <a href="https://wa.me" target="_blank" rel="noopener" class="b-wa">WhatsApp</a>
   </div>
 
-  <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button type="button" class="lightbox-close" id="lightboxClose">Kapat ✕</button>
+      <img id="lightboxImg" src="" alt="Büyük Görsel">
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+
+    const tabs = document.querySelectorAll(".tab-btn");
+    const items = document.querySelectorAll(".gallery-item");
+    tabs.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        tabs.forEach(b => b.classList.toggle("active", b === btn));
+        items.forEach(item => {
+          const match = filter === "all" || item.dataset.cat === filter;
+          item.style.display = match ? "" : "none";
+        });
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxClose = document.getElementById("lightboxClose");
+    document.querySelectorAll(".gallery-item img").forEach(img => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+  </script>
 </body>
 </html>
