@@ -6,17 +6,34 @@
   <title>Duman Market | Aksu Altıntaş Antalya</title>
   <meta name="description" content="Antalya Aksu Altıntaş şubesi 7/24 açıktır. Paket servis 13:00 - 03:00 arasındadır.">
   <meta name="theme-color" content="#161b22">
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <script async src="https://googletagmanager.com"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Duman Premium Market",
+      "telephone": "+905315116505",
+      "url": "https://share.google/I2aQa0Gf7jMp0Ayji",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Airport Luxury Homes, Altıntaş Mah. Kardeş Kentler Cad. D:1 B Blok No:41 BA",
+        "postalCode": "07112",
+        "addressLocality": "Aksu",
+        "addressRegion": "Antalya",
+        "addressCountry": "TR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    }
   </script>
-  <script src="https://botpress.cloud"></script>
-  <script src="https://bpcontent.cloud" defer></script>
   <style>
     :root { --accent:#f59e0b; --accent-hover:#d97706; --wa:#10b981; --text:#111827; --sub:#6b7280; --bg:#ffffff; --alt:#f9fafb; --border:#e5e7eb; --navy:#161b22; --navy-light:#1f2430; }
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -59,13 +76,17 @@
     .gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
     .gallery-item { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#fff; cursor:pointer; }
     .gallery-item img { width:100%; height:190px; object-fit:cover; display:block; background:var(--alt); }
+    .gallery-item.portrait img { object-position:center top; }
     .gallery-cap { padding:10px 12px; font-size:12px; font-weight:700; color:var(--text); display:flex; justify-content:space-between; gap:8px; }
     .gallery-cap span { color:var(--sub); font-weight:600; }
     .lightbox { position:fixed; inset:0; background:rgba(22,27,34,.92); display:none; align-items:center; justify-content:center; padding:20px; z-index:999; }
     .lightbox.open { display:flex; }
     .lightbox-box { max-width:900px; width:100%; position:relative; }
     .lightbox-box img { width:100%; max-height:80vh; object-fit:contain; border-radius:12px; display:block; margin:auto; background:#111827; }
-    .lightbox-close { position:absolute; top:-42px; right:0; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:6px 14px; font-weight:700; cursor:pointer; }
+    .lightbox-controls { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+    .lightbox-nav { display:flex; gap:8px; }
+    .lightbox-btn { background:var(--navy-light); color:#fff; border:1px solid rgba(255,255,255,.18); border-radius:6px; padding:6px 14px; font-weight:700; cursor:pointer; }
+    .lightbox-close { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:6px 14px; font-weight:700; cursor:pointer; }
     .strip { background:var(--navy); color:#fff; padding:40px 20px; text-align:center; }
     .strip-grid { max-width:1100px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; }
     .strip strong { display:block; font-size:16px; margin-bottom:4px; }
@@ -116,7 +137,7 @@
         <p>Günlük market ürünleri, soğuk içecekler ve atıştırmalık çeşitlerimizle haftanın 7 günü 24 saat hizmetinizdeyiz.</p>
         <div class="actions">
           <a href="tel:+905315116505" class="btn btn-primary">☎ Hemen Ara</a>
-          <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Sipariş</a>
+          <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20paket%20servis%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Sipariş</a>
         </div>
       </div>
     </section>
@@ -131,7 +152,7 @@
           <div class="card"><img src="./13.jpeg" alt="Soğuk İçecekler" class="card-thumb" loading="lazy"><h3>Soğuk İçecekler</h3><p>Geniş içecek ve meşrubat çeşitleri.</p></div>
           <div class="card"><img src="./16.jpeg" alt="Atıştırmalıklar" class="card-thumb" loading="lazy"><h3>Atıştırmalıklar</h3><p>Çikolata, cips ve bisküvi seçenekleri.</p></div>
           <div class="card"><img src="./1.jpeg" alt="Temel Market" class="card-thumb" loading="lazy"><h3>Temel Market</h3><p>Günlük ev ve mutfak ihtiyaçları.</p></div>
-          <div class="card"><img src="./12.jpeg" alt="Buz & Soğuk Ürün" class="card-thumb" loading="lazy"><h3>Buz & Soğuk Ürün</h3><p>Servis için buz ve soğuk ürünler.</p></div>
+          <div class="card"><img src="./7.jpeg" alt="Buz & Soğuk Ürün" class="card-thumb" loading="lazy"><h3>Buz & Soğuk Ürün</h3><p>Servis için buz ve soğuk ürünler.</p></div>
           <div class="card"><img src="./6.jpeg" alt="Kuruyemiş & Meze" class="card-thumb" loading="lazy"><h3>Kuruyemiş & Meze</h3><p>Taze kuruyemiş ve meze alternatifleri.</p></div>
           <div class="card"><img src="./3.jpeg" alt="Diğer Ürünler" class="card-thumb" loading="lazy"><h3>Diğer Ürünler</h3><p>Geniş ürün yelpazemiz için bize ulaşın.</p></div>
         </div>
@@ -152,22 +173,22 @@
         </div>
         <div class="gallery-grid" id="galleryGrid">
           <div class="gallery-item" data-cat="vitrin"><img src="./1.jpeg" alt="Vitrin 1" loading="lazy"><div class="gallery-cap">Reyon Görünümü <span>Vitrin</span></div></div>
-          <div class="gallery-item" data-cat="vitrin"><img src="./2.jpeg" alt="Vitrin 2" loading="lazy"><div class="gallery-cap">Kasa & Stand <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./2.jpeg" alt="Vitrin 2" loading="lazy"><div class="gallery-cap">Kasa & Stand <span>Vitrin</span></div></div>
           <div class="gallery-item" data-cat="ic-mekan"><img src="./3.jpeg" alt="İç Mekan 3" loading="lazy"><div class="gallery-cap">Mağaza Koridoru <span>İç Mekan</span></div></div>
-          <div class="gallery-item" data-cat="ic-mekan"><img src="./4.jpeg" alt="İç Mekan 4" loading="lazy"><div class="gallery-cap">Giriş Hattı <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./4.jpeg" alt="İç Mekan 4" loading="lazy"><div class="gallery-cap">Giriş Hattı <span>İç Mekan</span></div></div>
           <div class="gallery-item" data-cat="vitrin"><img src="./5.jpeg" alt="Vitrin 5" loading="lazy"><div class="gallery-cap">Aydınlatmalı Raflar <span>Vitrin</span></div></div>
           <div class="gallery-item" data-cat="vitrin"><img src="./6.jpeg" alt="Vitrin 6" loading="lazy"><div class="gallery-cap">Ürün Dizilimi <span>Vitrin</span></div></div>
-          <div class="gallery-item" data-cat="ic-mekan"><img src="./7.jpeg" alt="İç Mekan 7" loading="lazy"><div class="gallery-cap">Geniş Alan <span>İç Mekan</span></div></div>
-          <div class="gallery-item" data-cat="ic-mekan"><img src="./8.jpeg" alt="İç Mekan 8" loading="lazy"><div class="gallery-cap">Mağaza İçi <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./7.jpeg" alt="İç Mekan 7" loading="lazy"><div class="gallery-cap">Geniş Alan <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./8.jpeg" alt="İç Mekan 8" loading="lazy"><div class="gallery-cap">Mağaza İçi <span>İç Mekan</span></div></div>
           <div class="gallery-item" data-cat="vitrin"><img src="./9.jpeg" alt="Vitrin 9" loading="lazy"><div class="gallery-cap">Orta Stand <span>Vitrin</span></div></div>
           <div class="gallery-item" data-cat="vitrin"><img src="./10.jpeg" alt="Vitrin 10" loading="lazy"><div class="gallery-cap">Raf Bölümü <span>Vitrin</span></div></div>
-          <div class="gallery-item" data-cat="vitrin"><img src="./11.jpeg" alt="Vitrin 11" loading="lazy"><div class="gallery-cap">Dış Tabela & Giriş <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./11.jpeg" alt="Vitrin 11" loading="lazy"><div class="gallery-cap">Dış Tabela & Giriş <span>Vitrin</span></div></div>
           <div class="gallery-item" data-cat="sogutucu"><img src="./12.jpeg" alt="Soğutucu 12" loading="lazy"><div class="gallery-cap">Soğuk Ürün Hattı <span>Soğutucu</span></div></div>
           <div class="gallery-item" data-cat="sogutucu"><img src="./13.jpeg" alt="Soğutucu 13" loading="lazy"><div class="gallery-cap">İçecek Dolapları <span>Soğutucu</span></div></div>
-          <div class="gallery-item" data-cat="ic-mekan"><img src="./14.jpeg" alt="İç Mekan 14" loading="lazy"><div class="gallery-cap">Köşe Düzeni <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./14.jpeg" alt="İç Mekan 14" loading="lazy"><div class="gallery-cap">Köşe Düzeni <span>İç Mekan</span></div></div>
           <div class="gallery-item" data-cat="ic-mekan"><img src="./15.jpeg" alt="İç Mekan 15" loading="lazy"><div class="gallery-cap">Panoramik Görünüm <span>İç Mekan</span></div></div>
           <div class="gallery-item" data-cat="vitrin"><img src="./16.jpeg" alt="Vitrin 16" loading="lazy"><div class="gallery-cap">Atıştırmalık Reyonu <span>Vitrin</span></div></div>
-          <div class="gallery-item" data-cat="vitrin"><img src="./17.jpeg" alt="Vitrin 17" loading="lazy"><div class="gallery-cap">Cephe & Giriş <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./17.jpeg" alt="Vitrin 17" loading="lazy"><div class="gallery-cap">Cephe & Giriş <span>Vitrin</span></div></div>
         </div>
       </div>
     </section>
@@ -185,6 +206,20 @@
         <div class="title-box">
           <h2>Hakkımızda</h2>
           <p>Antalya Aksu Altıntaş bölgesinde düzenli, hızlı ve güvenilir market hizmeti sunuyoruz.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>🕒 7/24 Açık Mağaza</h3>
+            <p>Gündüz ve gece kesintisiz açık kasamızla acil alışverişlerinizde yanınızdayız.</p>
+          </div>
+          <div class="card">
+            <h3>🛵 Paket Servis (13:00 – 03:00)</h3>
+            <p>Altıntaş ve çevre sitelere konum üzerinden hızlı sipariş teslimatı sağlıyoruz.</p>
+          </div>
+          <div class="card">
+            <h3>❄️ Soğuk Zincir & Çeşit</h3>
+            <p>İçecek, buz ve atıştırmalık reyonlarımız düzenli kontrol edilerek taze tutulur.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -204,7 +239,7 @@
           <div class="card">
             <h3>📍 Adres</h3>
             <p>Airport Luxury Homes, Altıntaş Mah. Kardeş Kentler Cad. D:1 B Blok No:41 BA, 07112 Aksu / Antalya</p>
-            <a href="https://share.google/I2aQa0Gf7jMp0Ayji" target="_blank" rel="noopener" class="link-accent">Haritada Aç →</a>
+            <a href="https://share.google/I2aQa0Gf7jMp0Ayji" target="_blank" rel="noopener noreferrer" class="link-accent">Haritada Aç →</a>
           </div>
           <div class="card">
             <h3>☎ Telefon</h3>
@@ -214,7 +249,7 @@
           <div class="card">
             <h3>💬 WhatsApp</h3>
             <p>Konum ve sipariş listesi göndermek için yazın.</p>
-            <a href="https://wa.me" target="_blank" rel="noopener" class="link-accent">WhatsApp'tan Mesaj Gönder →</a>
+            <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20konum%20ve%20sipari%C5%9F%20listesi%20g%C3%B6ndermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="link-accent">WhatsApp'tan Mesaj Gönder →</a>
           </div>
         </div>
         <iframe
@@ -236,12 +271,18 @@
 
   <div class="bottom-bar">
     <a href="tel:+905315116505" class="b-call">☎ Hemen Ara</a>
-    <a href="https://wa.me" target="_blank" rel="noopener" class="b-wa">WhatsApp</a>
+    <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20paket%20servis%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="b-wa">WhatsApp</a>
   </div>
 
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <div class="lightbox-box">
-      <button type="button" class="lightbox-close" id="lightboxClose">Kapat ✕</button>
+      <div class="lightbox-controls">
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-btn" id="lightboxPrev">← Önceki</button>
+          <button type="button" class="lightbox-btn" id="lightboxNext">Sonraki →</button>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose">Kapat ✕</button>
+      </div>
       <img id="lightboxImg" src="" alt="Büyük Görsel">
     </div>
   </div>
@@ -250,7 +291,7 @@
     document.getElementById("yr").textContent = new Date().getFullYear();
 
     const tabs = document.querySelectorAll(".tab-btn");
-    const items = document.querySelectorAll(".gallery-item");
+    const items = Array.from(document.querySelectorAll(".gallery-item"));
     tabs.forEach(btn => {
       btn.addEventListener("click", () => {
         const filter = btn.dataset.filter;
@@ -265,20 +306,39 @@
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxClose = document.getElementById("lightboxClose");
-    document.querySelectorAll(".gallery-item img").forEach(img => {
-      img.addEventListener("click", () => {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.classList.add("open");
-        lightbox.setAttribute("aria-hidden", "false");
-      });
+    const lightboxPrev = document.getElementById("lightboxPrev");
+    const lightboxNext = document.getElementById("lightboxNext");
+    const galleryImgs = Array.from(document.querySelectorAll(".gallery-item img"));
+    let currentIdx = 0;
+
+    function openLightbox(index) {
+      currentIdx = (index + galleryImgs.length) % galleryImgs.length;
+      const img = galleryImgs[currentIdx];
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+    }
+
+    galleryImgs.forEach((img, idx) => {
+      img.addEventListener("click", () => openLightbox(idx));
     });
+
     function closeLightbox() {
       lightbox.classList.remove("open");
       lightbox.setAttribute("aria-hidden", "true");
     }
+
+    lightboxPrev.addEventListener("click", () => openLightbox(currentIdx - 1));
+    lightboxNext.addEventListener("click", () => openLightbox(currentIdx + 1));
     lightboxClose.addEventListener("click", closeLightbox);
     lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", e => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") openLightbox(currentIdx - 1);
+      if (e.key === "ArrowRight") openLightbox(currentIdx + 1);
+    });
   </script>
 </body>
 </html>
