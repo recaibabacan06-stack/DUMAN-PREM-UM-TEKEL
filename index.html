@@ -79,7 +79,7 @@
     .gallery-item.portrait img { object-position:center top; }
     .gallery-cap { padding:10px 12px; font-size:12px; font-weight:700; color:var(--text); display:flex; justify-content:space-between; gap:8px; }
     .gallery-cap span { color:var(--sub); font-weight:600; }
-    .lightbox { position:fixed; inset:0; background:rgba(22,27,34,.92); display:none; align-items:center; justify-content:center; padding:20px; z-index:999; }
+    .lightbox { position:fixed; inset:0; background:rgba(22,27,34,.92); display:none; align-items:center; justify-content:center; padding:20px; z-index:10000; }
     .lightbox.open { display:flex; }
     .lightbox-box { max-width:900px; width:100%; position:relative; }
     .lightbox-box img { width:100%; max-height:80vh; object-fit:contain; border-radius:12px; display:block; margin:auto; background:#111827; }
@@ -98,11 +98,275 @@
     iframe { width:100%; height:360px; border:0; border-radius:12px; margin-top:24px; }
     footer { background:var(--navy); color:#9ca3af; text-align:center; padding:36px 20px; font-size:13px; }
     footer strong { color:#fff; font-size:18px; display:block; margin-bottom:6px; }
-    .wa-float { position:fixed; right:20px; bottom:20px; z-index:250; background:var(--wa); color:#fff; padding:12px 18px; border-radius:999px; font-size:14px; font-weight:800; box-shadow:0 10px 25px rgba(16,185,129,.35); display:flex; align-items:center; gap:8px; }
-    .wa-float:hover { filter:brightness(1.06); }
+    .wa-float {
+      position: fixed !important;
+      right: 20px !important;
+      bottom: 20px !important;
+      z-index: 9999 !important;
+      display: inline-flex !important;
+      align-items: center;
+      gap: 10px;
+      background: #25D366 !important;
+      color: #ffffff !important;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .wa-float:hover { background: #1ebe5d !important; transform: translateY(-2px); }
+    .wa-float svg { width: 22px; height: 22px; fill: #ffffff; flex-shrink: 0; }
     .bottom-bar { display:none; }
     @media (max-width:760px) {
       nav { display:none; }
       body { padding-bottom:56px; }
-      .wa-float { right:14px; bottom:74px; padding:11px 16px; font-size:13px; }
-      .bottom-bar { display:grid; grid-
+      .wa-float { right: 14px !important; bottom: 72px !important; padding: 11px 16px; font-size: 13px; }
+      .bottom-bar { display:grid; grid-template-columns:1fr 1fr; position:fixed; bottom:0; left:0; width:100%; z-index:200; }
+      .bottom-bar a { text-align:center; color:#fff; padding:14px; font-weight:700; font-size:14px; }
+      .b-call { background:#1f2430; }
+      .b-wa { background:var(--wa); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="notice">ANTALYA · AKSU · ALTINTAŞ &nbsp;|&nbsp; MAĞAZA: 7/24 AÇIK &nbsp;|&nbsp; PAKET SERVİS: 13:00 – 03:00</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="logo">
+        <div class="logo-badge">D</div>
+        <div>DUMAN <span>PREMIUM</span> MARKET</div>
+      </a>
+      <nav>
+        <a href="#urunler">Ürünler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <a href="tel:+905315116505" class="call-top">0531 511 65 05</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="banner">
+      <div class="banner-inner">
+        <div class="tag">Antalya · Aksu · Altıntaş</div>
+        <h1>Kesintisiz Hizmet,<br><span>Güvenilir Alışveriş.</span></h1>
+        <p>Günlük market ürünleri, soğuk içecekler ve atıştırmalık çeşitlerimizle haftanın 7 günü 24 saat hizmetinizdeyiz.</p>
+        <div class="actions">
+          <a href="tel:+905315116505" class="btn btn-primary">☎ Hemen Ara</a>
+          <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20paket%20servis%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Sipariş</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="urunler">
+      <div class="wrap">
+        <div class="title-box">
+          <h2>Ürün Kategorileri</h2>
+          <p>İhtiyacınız olan tüm ürünler mağazamızda ve kapınızda.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><img src="./13.jpeg" alt="Soğuk İçecekler" class="card-thumb" loading="lazy"><h3>Soğuk İçecekler</h3><p>Geniş içecek ve meşrubat çeşitleri.</p></div>
+          <div class="card"><img src="./16.jpeg" alt="Atıştırmalıklar" class="card-thumb" loading="lazy"><h3>Atıştırmalıklar</h3><p>Çikolata, cips ve bisküvi seçenekleri.</p></div>
+          <div class="card"><img src="./1.jpeg" alt="Temel Market" class="card-thumb" loading="lazy"><h3>Temel Market</h3><p>Günlük ev ve mutfak ihtiyaçları.</p></div>
+          <div class="card"><img src="./7.jpeg" alt="Buz & Soğuk Ürün" class="card-thumb" loading="lazy"><h3>Buz & Soğuk Ürün</h3><p>Servis için buz ve soğuk ürünler.</p></div>
+          <div class="card"><img src="./6.jpeg" alt="Kuruyemiş & Meze" class="card-thumb" loading="lazy"><h3>Kuruyemiş & Meze</h3><p>Taze kuruyemiş ve meze alternatifleri.</p></div>
+          <div class="card"><img src="./3.jpeg" alt="Diğer Ürünler" class="card-thumb" loading="lazy"><h3>Diğer Ürünler</h3><p>Geniş ürün yelpazemiz için bize ulaşın.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="info-section">
+      <div class="wrap">
+        <div class="title-box">
+          <h2>Galeri & Vitrin</h2>
+          <p>Mağaza içi reyonlarımız, soğutucu dolaplarımız ve vitrin görünümleri.</p>
+        </div>
+        <div class="gallery-tabs" role="tablist" aria-label="Galeri kategorileri">
+          <button type="button" class="tab-btn active" data-filter="all">Tümü (17)</button>
+          <button type="button" class="tab-btn" data-filter="ic-mekan">İç Mekan</button>
+          <button type="button" class="tab-btn" data-filter="sogutucu">Soğutucu & İçecek</button>
+          <button type="button" class="tab-btn" data-filter="vitrin">Raflar & Vitrin</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item" data-cat="vitrin"><img src="./1.jpeg" alt="Vitrin 1" loading="lazy"><div class="gallery-cap">Reyon Görünümü <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./2.jpeg" alt="Vitrin 2" loading="lazy"><div class="gallery-cap">Kasa & Stand <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./3.jpeg" alt="İç Mekan 3" loading="lazy"><div class="gallery-cap">Mağaza Koridoru <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./4.jpeg" alt="İç Mekan 4" loading="lazy"><div class="gallery-cap">Giriş Hattı <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./5.jpeg" alt="Vitrin 5" loading="lazy"><div class="gallery-cap">Aydınlatmalı Raflar <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./6.jpeg" alt="Vitrin 6" loading="lazy"><div class="gallery-cap">Ürün Dizilimi <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./7.jpeg" alt="İç Mekan 7" loading="lazy"><div class="gallery-cap">Geniş Alan <span>İç Mekan</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./8.jpeg" alt="İç Mekan 8" loading="lazy"><div class="gallery-cap">Mağaza İçi <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./9.jpeg" alt="Vitrin 9" loading="lazy"><div class="gallery-cap">Orta Stand <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./10.jpeg" alt="Vitrin 10" loading="lazy"><div class="gallery-cap">Raf Bölümü <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./11.jpeg" alt="Vitrin 11" loading="lazy"><div class="gallery-cap">Dış Tabela & Giriş <span>Vitrin</span></div></div>
+          <div class="gallery-item" data-cat="sogutucu"><img src="./12.jpeg" alt="Soğutucu 12" loading="lazy"><div class="gallery-cap">Soğuk Ürün Hattı <span>Soğutucu</span></div></div>
+          <div class="gallery-item" data-cat="sogutucu"><img src="./13.jpeg" alt="Soğutucu 13" loading="lazy"><div class="gallery-cap">İçecek Dolapları <span>Soğutucu</span></div></div>
+          <div class="gallery-item portrait" data-cat="ic-mekan"><img src="./14.jpeg" alt="İç Mekan 14" loading="lazy"><div class="gallery-cap">Köşe Düzeni <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="ic-mekan"><img src="./15.jpeg" alt="İç Mekan 15" loading="lazy"><div class="gallery-cap">Panoramik Görünüm <span>İç Mekan</span></div></div>
+          <div class="gallery-item" data-cat="vitrin"><img src="./16.jpeg" alt="Vitrin 16" loading="lazy"><div class="gallery-cap">Atıştırmalık Reyonu <span>Vitrin</span></div></div>
+          <div class="gallery-item portrait" data-cat="vitrin"><img src="./17.jpeg" alt="Vitrin 17" loading="lazy"><div class="gallery-cap">Cephe & Giriş <span>Vitrin</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="strip-grid">
+        <div><strong>📍 Konum</strong><span>Aksu / Altıntaş, Antalya</span></div>
+        <div><strong>🕒 Çalışma Saatleri</strong><span>Mağaza: 7/24 · Paket: 13:00 – 03:00</span></div>
+        <div><strong>☎ Hızlı İletişim</strong><span>0531 511 65 05</span></div>
+      </div>
+    </div>
+
+    <section id="hakkimizda" class="info-section">
+      <div class="wrap">
+        <div class="title-box">
+          <h2>Hakkımızda</h2>
+          <p>Antalya Aksu Altıntaş bölgesinde düzenli, hızlı ve güvenilir market hizmeti sunuyoruz.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>🕒 7/24 Açık Mağaza</h3>
+            <p>Gündüz ve gece kesintisiz açık kasamızla acil alışverişlerinizde yanınızdayız.</p>
+          </div>
+          <div class="card">
+            <h3>🛵 Paket Servis (13:00 – 03:00)</h3>
+            <p>Altıntaş ve çevre sitelere konum üzerinden hızlı sipariş teslimatı sağlıyoruz.</p>
+          </div>
+          <div class="card">
+            <h3>❄️ Soğuk Zincir & Çeşit</h3>
+            <p>İçecek, buz ve atıştırmalık reyonlarımız düzenli kontrol edilerek taze tutulur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <div class="wrap">
+        <div class="title-box">
+          <h2>İletişim & Konum</h2>
+          <p>Sipariş ve bilgi için bize dilediğiniz zaman ulaşabilirsiniz.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>🕒 Güncel Çalışma Saatleri</h3>
+            <div class="hours-highlight">Mağaza: 7/24 Açık</div>
+            <p>Paket servisimiz her gün <strong>13:00 – 03:00</strong> saatleri arasında aktiftir.</p>
+          </div>
+          <div class="card">
+            <h3>📍 Adres</h3>
+            <p>Airport Luxury Homes, Altıntaş Mah. Kardeş Kentler Cad. D:1 B Blok No:41 BA, 07112 Aksu / Antalya</p>
+            <a href="https://share.google/I2aQa0Gf7jMp0Ayji" target="_blank" rel="noopener noreferrer" class="link-accent">Haritada Aç →</a>
+          </div>
+          <div class="card">
+            <h3>☎ Telefon</h3>
+            <p>Sipariş ve ürün bilgisi için doğrudan arayın.</p>
+            <a href="tel:+905315116505" class="link-accent">0531 511 65 05</a>
+          </div>
+          <div class="card">
+            <h3>💬 WhatsApp</h3>
+            <p>Konum ve sipariş listesi göndermek için yazın.</p>
+            <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20konum%20ve%20sipari%C5%9F%20listesi%20g%C3%B6ndermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="link-accent">WhatsApp'tan Mesaj Gönder →</a>
+          </div>
+        </div>
+        <iframe
+          title="Duman Premium Market Konum Haritası"
+          src="https://maps.google.com/maps?q=Airport+Luxury+Homes,+Alt%C4%B1nta%C5%9F+Mah.+Karde%C5%9F+Kentler+Cad.+D:1+B+Blok+No:41+BA,+07112+Aksu+Antalya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          allowfullscreen=""
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>DUMAN PREMIUM MARKET</strong>
+    <p>Mağaza: 7/24 Açık | Paket Servis: 13:00 – 03:00</p>
+    <p style="margin-top:12px;">© <span id="yr"></span> Duman Premium Market. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20paket%20servis%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="WhatsApp Sipariş">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 .5C7.4.5.5 7.4.5 16c0 2.8.7 5.5 2.1 7.9L.6 31.4l7.7-2c2.3 1.3 5 2 7.7 2 8.6 0 15.5-6.9 15.5-15.4C31.5 7.4 24.6.5 16 .5zm0 28.1c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2.1-2-4.5-2-7 0-7.2 5.8-13 12.9-13 3.5 0 6.7 1.3 9.2 3.8s3.8 5.7 3.8 9.2c0 7.1-5.8 13-13 13zm7.1-9.7c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.7.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.2 6.6 5.9.9.4 1.6.6 2.2.8.9.3 1.8.2 2.4.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="bottom-bar">
+    <a href="tel:+905315116505" class="b-call">☎ Hemen Ara</a>
+    <a href="https://wa.me/905315116505?text=Merhaba%20Duman%20Premium%20Market%2C%20paket%20servis%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer" class="b-wa">WhatsApp</a>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <div class="lightbox-controls">
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-btn" id="lightboxPrev">← Önceki</button>
+          <button type="button" class="lightbox-btn" id="lightboxNext">Sonraki →</button>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose">Kapat ✕</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Büyük Görsel">
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+
+    const tabs = document.querySelectorAll(".tab-btn");
+    const items = Array.from(document.querySelectorAll(".gallery-item"));
+    tabs.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        tabs.forEach(b => b.classList.toggle("active", b === btn));
+        items.forEach(item => {
+          const match = filter === "all" || item.dataset.cat === filter;
+          item.style.display = match ? "" : "none";
+        });
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxClose = document.getElementById("lightboxClose");
+    const lightboxPrev = document.getElementById("lightboxPrev");
+    const lightboxNext = document.getElementById("lightboxNext");
+    const galleryImgs = Array.from(document.querySelectorAll(".gallery-item img"));
+    let currentIdx = 0;
+
+    function openLightbox(index) {
+      currentIdx = (index + galleryImgs.length) % galleryImgs.length;
+      const img = galleryImgs[currentIdx];
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+    }
+
+    galleryImgs.forEach((img, idx) => {
+      img.addEventListener("click", () => openLightbox(idx));
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+
+    lightboxPrev.addEventListener("click", () => openLightbox(currentIdx - 1));
+    lightboxNext.addEventListener("click", () => openLightbox(currentIdx + 1));
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", e => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") openLightbox(currentIdx - 1);
+      if (e.key === "ArrowRight") openLightbox(currentIdx + 1);
+    });
+  </script>
+</body>
+</html>
